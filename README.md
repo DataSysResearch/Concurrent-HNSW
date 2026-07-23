@@ -1,4 +1,11 @@
 # Hnswlib - fast approximate nearest neighbor search
+
+> **DataSys baseline fork:** This repository preserves the concurrent HNSW baseline
+> used in DataSys evaluation. It follows
+> [carsontung666/HNSW-CC-Bench](https://github.com/carsontung666/HNSW-CC-Bench)
+> in the [nmslib/hnswlib](https://github.com/nmslib/hnswlib) fork network;
+> upstream authorship and licensing remain unchanged.
+
 Header-only C++ HNSW implementation with python bindings, insertions and updates.
 
 **NEWS:**
