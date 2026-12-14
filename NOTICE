@@ -1,0 +1,8 @@
+ANNchor
+
+This distribution includes code derived from hnswlib:
+https://github.com/nmslib/hnswlib
+
+hnswlib is distributed under the Apache License, Version 2.0. ANNchor modifies
+the bundled hnswlib code for commit-snapshot visibility, fresh-validation hooks,
+two-stage insert landing, and cooperative scheduling checkpoints.
